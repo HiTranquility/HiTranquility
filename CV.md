@@ -41,9 +41,8 @@ breaking a project.
   deletes, force pushes, registry changes, download-into-shell and secret files; scripts are read before they run.
 - **Keeps the human in charge of risky steps**: approvals are bound to the exact input by SHA-256 and can only be
   given from the user's own terminal; "delete" goes to a restorable trash with a manifest.
-- **Turned it into an open-core product**: the guard is free (Apache-2.0); paid domain packs (AutoCAD, MATLAB,
-  capstone, desktop GUI) are tested on real runs — e.g. AutoCAD 2025 batch drawing through `accoreconsole` — and
-  shipped as signed, per-buyer bundles.
+- **Turned it into an open-core product**: the guard is free (Apache-2.0); paid workflow packs for engineering,
+  student and office work are tested on real runs and shipped as signed, per-buyer bundles.
 
 **IPLMS — smart parking management (capstone)** &nbsp;·&nbsp; *Sep 2026 – present* &nbsp;·&nbsp; team lead, 2 people &nbsp;·&nbsp; code on request
 <br/><sub>NestJS · FastAPI · gRPC · ONNX Runtime · React · Flutter · PostgreSQL · pgvector · ClickHouse · Helm</sub>

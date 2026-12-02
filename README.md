@@ -52,14 +52,14 @@ an agent makes:
 
 <sub>Python, standard library only · Claude Code & Antigravity · Windows, WSL2, Linux, macOS · Apache-2.0</sub>
 
-**Outrigger Pro** adds paid domain workflows the agent follows step by step, tested on real runs:
+**Outrigger Pro** — ready-made workflows, already proven on real projects, that an agent follows step by step:
 
-| 📐 AutoCAD | 📊 MATLAB | 🎓 Capstone | 🖥️ Desktop GUI |
-| :-- | :-- | :-- | :-- |
-| batch drawing via `accoreconsole`, reusing existing blocks first | scripted analysis and reports | from requirements to defence | desktop-app automation |
+| 🛠️ Engineering & technical work | 🎓 Student projects | 🏢 Office & business |
+| :-- | :-- | :-- |
+| design tools, numerical computing, desktop automation | from first idea to the final defence | documents, checks and reports |
 
-Student · Standard · Enterprise editions, or built for your own process →
-[ask here](https://github.com/HiTranquility/outrigger-agent/issues/new?template=pro-pack-inquiry.yml)
+Student · Standard · Enterprise editions, or a workflow built around your own process.
+Packs, prices and what each one covers → [order page](https://github.com/HiTranquility/outrigger-agent/issues/new?template=pro-pack-inquiry.yml)
 
 ## 📏 By the numbers
 
