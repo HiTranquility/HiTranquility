@@ -42,10 +42,6 @@
 
 > *An outrigger keeps a fast, narrow canoe from capsizing. This one does the same for an AI agent in bypass mode.*
 
-<table>
-  <tr>
-    <td valign="top" width="58%">
-
 **[Outrigger](https://github.com/HiTranquility/outrigger-agent)** is a fail-closed hook that judges every tool call
 an agent makes:
 
@@ -56,24 +52,14 @@ an agent makes:
 
 <sub>Python, standard library only · Claude Code & Antigravity · Windows, WSL2, Linux, macOS · Apache-2.0</sub>
 
-</td>
-<td valign="top" width="42%">
+**Outrigger Pro** adds paid domain workflows the agent follows step by step, tested on real runs:
 
-**Outrigger Pro** — paid domain workflows the agent follows step by step, tested on real runs:
+| 📐 AutoCAD | 📊 MATLAB | 🎓 Capstone | 🖥️ Desktop GUI |
+| :-- | :-- | :-- | :-- |
+| batch drawing via `accoreconsole`, reusing existing blocks first | scripted analysis and reports | from requirements to defence | desktop-app automation |
 
-| Pack | Example |
-| :-- | :-- |
-| 📐 AutoCAD | batch drawing via `accoreconsole`, reuse existing blocks first |
-| 📊 MATLAB | scripted analysis & reports |
-| 🎓 Capstone | requirements → defence |
-| 🖥️ Desktop GUI | app automation |
-
-Student · Standard · Enterprise · or built for your process →
+Student · Standard · Enterprise editions, or built for your own process →
 [ask here](https://github.com/HiTranquility/outrigger-agent/issues/new?template=pro-pack-inquiry.yml)
-
-</td>
-  </tr>
-</table>
 
 ## 📏 By the numbers
 
