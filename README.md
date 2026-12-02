@@ -1,98 +1,65 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0f2027,50:203a43,100:2c5364&text=Tranquility&fontColor=e0f2f1&fontSize=56&fontAlignY=36&desc=Backend%20and%20cloud%20engineer%20-%20guardrails%20for%20AI%20coding%20agents&descSize=16&descAlignY=58" alt="Tranquility" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f2027,50:203a43,100:2c5364&text=Tranquility&fontColor=e0f2f1&fontSize=54&fontAlignY=38&desc=Backend%20and%20cloud%20engineer%20-%20guardrails%20for%20AI%20coding%20agents&descSize=15&descAlignY=60" alt="Tranquility" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3200&pause=900&color=4DB6AC&center=true&vCenter=true&width=620&lines=Correct+under+load%3A+stock%2C+orders%2C+payments;Cloud+as+code%3A+AWS+%2B+Terraform+%2B+CI%2FCD;Agents+at+full+speed%2C+humans+keep+the+decisions;Every+number+comes+with+a+re-run+command" alt="typing intro"/>
+  <a href="CV.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-203a43?style=for-the-badge" alt="Résumé"/></a>&nbsp;
+  <a href="WORK.md"><img src="https://img.shields.io/badge/How_I_work-evidence-203a43?style=for-the-badge" alt="How I work"/></a>&nbsp;
+  <a href="https://github.com/HiTranquility/outrigger-agent"><img src="https://img.shields.io/badge/Outrigger-open_source-203a43?style=for-the-badge" alt="Outrigger"/></a>
 </p>
 
-<p align="center">
-  <a href="CV.md"><img src="https://img.shields.io/badge/CV-read-2c5364?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"/></a>
-  <a href="WORK.md"><img src="https://img.shields.io/badge/How_I_work-with_evidence-203a43?style=for-the-badge&logo=checkmarx&logoColor=white" alt="How I work"/></a>
-  <a href="https://github.com/HiTranquility/outrigger-agent"><img src="https://img.shields.io/badge/Outrigger-open_source-0f2027?style=for-the-badge&logo=github&logoColor=white" alt="Outrigger"/></a>
-</p>
+<p align="center"><sub>Ho Chi Minh City, Vietnam &nbsp;·&nbsp; open to backend and cloud roles &nbsp;·&nbsp; contact through GitHub</sub></p>
 
-<p align="center"><sub>Ho Chi Minh City, Vietnam · open to backend / cloud roles · contact through GitHub</sub></p>
+<br/>
 
----
+### About
 
-## ✦ What I build
+I build backends where money is on the line — stock, orders and payments that stay correct when many people hit them
+at once — and ship them to AWS as code. Every fix starts with a test that reproduces the failure, every decision is
+written down with the options that lost, and every number below can be re-run.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>⚖️ Correct under load</h3>
-      Stock, orders and payments that stay right with 200 buyers racing for 50 units — conditional updates, outbox
-      events, idempotent retries. Each fix starts with a test that reproduces the failure.
-    </td>
-    <td width="33%" valign="top">
-      <h3>☁️ Cloud as code</h3>
-      AWS with Terraform — VPC, ECS, RDS, load balancer — and pipelines that deploy on merge, with a preview
-      environment per pull request gated by Playwright and Lighthouse.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🛡️ Safe AI agents</h3>
-      A guard that lets coding agents run with full permissions without wrecking the project: destructive commands
-      blocked, scripts read before they run, approvals bound to the exact input.
-    </td>
-  </tr>
-</table>
+Lately I build the guardrails that let AI coding agents work at full speed without breaking a project.
 
-## ⛵ Featured — Outrigger
+<br/>
+
+### Featured &nbsp;·&nbsp; [Outrigger](https://github.com/HiTranquility/outrigger-agent)
 
 > *An outrigger keeps a fast, narrow canoe from capsizing. This one does the same for an AI agent in bypass mode.*
 
-**[Outrigger](https://github.com/HiTranquility/outrigger-agent)** is a fail-closed hook that judges every tool call
-an agent makes:
+A fail-closed hook that judges every tool call an agent makes. It blocks recursive deletes, force pushes and secret
+reads, reads scripts before they run, binds each approval to the exact input, and sends "delete" to a restorable
+trash. Python standard library only · Claude Code and Antigravity · Windows, WSL2, Linux, macOS · Apache-2.0.
 
-- 🧱 blocks recursive deletes, force pushes, registry edits, download-into-shell, secret files
-- 🔍 reads `.sh` / `.ps1` / Python / Node scripts **before** they run
-- 🔏 approvals are bound to the exact input by SHA-256 and given only from your own terminal
-- ♻️ "delete" goes to a restorable trash with a manifest
+**Outrigger Pro** adds ready-made workflows, already proven on real projects, for engineering, student and office
+work — in Student, Standard and Enterprise editions, or built around your own process.
+[Ask about a pack →](https://github.com/HiTranquility/outrigger-agent/issues/new?template=pro-pack-inquiry.yml)
 
-<sub>Python, standard library only · Claude Code & Antigravity · Windows, WSL2, Linux, macOS · Apache-2.0</sub>
+<br/>
 
-**Outrigger Pro** — ready-made workflows, already proven on real projects, that an agent follows step by step:
+### Proof, not adjectives
 
-| 🛠️ Engineering & technical work | 🎓 Student projects | 🏢 Office & business |
+| Result | How it was measured | Project |
 | :-- | :-- | :-- |
-| design tools, numerical computing, desktop automation | from first idea to the final defence | documents, checks and reports |
+| **0 units left, 3 of 3 runs** | 200 concurrent buyers for 50 units, after fixing a lost update | E-Shop |
+| **1,000 / 1,000 events, 0 duplicates** | consumer killed mid-run, outbox pattern | E-Shop |
+| **1.7–1.9× faster** detection | ONNX Runtime, model only, CPU | IPLMS |
+| **16 / 20 unsafe answers blocked, 0 / 15 false blocks** | 95-case chatbot test set | IPLMS |
+| **64% fewer instance-hours** | Spot previews on weekday office hours only | E-Shop |
 
-Student · Standard · Enterprise editions, or a workflow built around your own process.
-Packs, prices and what each one covers → [order page](https://github.com/HiTranquility/outrigger-agent/issues/new?template=pro-pack-inquiry.yml)
+<sub>Sources, re-run commands and the limits of each number → <a href="WORK.md#evidence">WORK.md</a> &nbsp;·&nbsp;
+IPLMS (smart-parking capstone) and E-Shop (e-commerce on AWS): code on request.</sub>
 
-## 📏 By the numbers
+<br/>
 
-| | Result | Project |
-| :--: | :-- | :-- |
-| 🧮 | **0 units left in 3/3 runs** — 200 concurrent buyers, 50 units, after fixing a lost update | E-Shop |
-| 📨 | **1,000/1,000 events, 0 duplicates** — consumer killed mid-run, outbox pattern | E-Shop |
-| ⚡ | **1.7–1.9× faster** plate detector on ONNX Runtime (model only, CPU) | IPLMS |
-| 🧯 | **16/20 unsafe chatbot answers blocked, 0/15 false blocks** | IPLMS |
-| 💸 | **64% fewer instance-hours** — Spot previews only on weekday office hours | E-Shop |
-
-<sub>Every row has a source and a re-run command, plus the limits I state up front → <a href="WORK.md#evidence">WORK.md</a></sub>
-
-## 🗂️ Other work
-
-| Project | What | Code |
-| :-- | :-- | :-- |
-| **IPLMS** — smart parking (capstone, team lead) | 6 services on shared gRPC contracts · plate recognition incl. two-line plates · Flutter app · Helm releases | on request |
-| **E-Shop** — e-commerce & affiliate on AWS | .NET · Terraform · ECS · RDS · outbox · per-PR preview environments | on request |
-| [E-commerce backend](https://github.com/HiTranquility/EcomWebsite-Backend) · [frontend](https://github.com/HiTranquility/EcomWebsite-Frontend) | earlier public version of the same platform | public |
-
-## 🧰 Toolbox
+### Stack
 
 <p>
-  <img src="https://img.shields.io/badge/C%23-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
   <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white"/>
-  <br/>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900"/>
@@ -101,19 +68,8 @@ Packs, prices and what each one covers → [order page](https://github.com/HiTra
   <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white"/>
 </p>
 
-## 🧭 How I work
-
-```text
- request ──▶ options & cost ──▶ build in slices ──▶ measure ──▶ second-agent review ──▶ report
-   (verbatim)   (human picks)     (schema/UI gates)   (re-runnable)  (rules, not taste)    (+ what is NOT done)
-```
-
-Reproduce the failure before fixing it · write the decision down when it is made · the one who writes is not the one
-who checks. Full version, with what I have **not** proven yet → [WORK.md](WORK.md).
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2c5364,50:203a43,100:0f2027" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:2c5364,50:203a43,100:0f2027" width="100%"/>
 </p>

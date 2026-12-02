@@ -1,6 +1,6 @@
 # How I work — with evidence
 
-[← Profile](README.md) · [CV](CV.md)
+[← Profile](README.md) · [Résumé (PDF)](CV.pdf)
 
 ## Principles
 
@@ -55,6 +55,6 @@ with every permission, and the human keeps the decisions. The same method, packa
 
 ## Work with me
 
-- Hiring: start with the [CV](CV.md); I can walk through any row above and re-run it.
+- Hiring: start with the [Résumé (PDF)](CV.pdf); I can walk through any row above and re-run it.
 - Outrigger Pro packs or a workflow built for your own process:
   [open an inquiry](https://github.com/HiTranquility/outrigger-agent/issues/new?template=pro-pack-inquiry.yml).
