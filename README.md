@@ -14,29 +14,29 @@
 
 ### About
 
-I build backends where money is on the line — stock, orders and payments that stay correct when many people hit them
-at once — and ship them to AWS as code. Every fix starts with a test that reproduces the failure, every decision is
-written down with the options that lost, and every number below can be re-run.
+I'm a backend engineer finishing my B.Eng. in Software Engineering at HCMUTE in December 2026. Most of what I build
+is .NET and NestJS services for stock, orders and payments, deployed to AWS with Terraform.
 
-Lately I build the guardrails that let AI coding agents work at full speed without breaking a project.
+When something breaks, I write a test that fails first, then fix it. The numbers further down come from those tests,
+and I can run them again in front of you.
+
+I use Claude Code and Codex every day. Outrigger is the guard I run them with.
 
 <br/>
 
 ### Featured &nbsp;·&nbsp; [Outrigger](https://github.com/HiTranquility/outrigger-agent)
 
-> *An outrigger keeps a fast, narrow canoe from capsizing. This one does the same for an AI agent in bypass mode.*
+A hook that checks every command an AI agent tries to run. Recursive deletes, force pushes and reading secret files
+are stopped until you approve them from your own terminal, and a "delete" goes to a trash you can restore from.
+Written in plain Python with no dependencies; works with Claude Code and Antigravity on Windows, WSL2, Linux and macOS.
 
-A fail-closed hook that judges every tool call an agent makes. It blocks recursive deletes, force pushes and secret
-reads, reads scripts before they run, binds each approval to the exact input, and sends "delete" to a restorable
-trash. Python standard library only · Claude Code and Antigravity · Windows, WSL2, Linux, macOS · Apache-2.0.
-
-**Outrigger Pro** adds ready-made workflows, already proven on real projects, for engineering, student and office
-work — in Student, Standard and Enterprise editions, or built around your own process.
+**Outrigger Pro** is the paid part: step-by-step workflows I've tested on real projects, for engineering, student and
+office work. There are Student, Standard and Enterprise editions, and I also build workflows around a team's own process.
 [Ask about a pack →](https://github.com/HiTranquility/outrigger-agent/issues/new?template=pro-pack-inquiry.yml)
 
 <br/>
 
-### Proof, not adjectives
+### Numbers I can re-run
 
 | Result | How it was measured | Project |
 | :-- | :-- | :-- |
