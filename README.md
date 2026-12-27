@@ -45,7 +45,7 @@ there were fifty units in stock.
 | Measured | What it means, and where it stops |
 | :-- | :-- |
 | **0 left, 3 of 3 runs** | 200 buyers, 50 units, after fixing a lost update. The fix is on a branch that is not merged yet. |
-| **1,000 of 1,000** | Events delivered with the consumer killed mid-run, 0 duplicates. Test environment, not live traffic. |
+| **1,000 of 1,000** | Events arrived in each of three runs, through a dropped connection and two ten-second outages. One event was handled twice in one run. Test environment, not live traffic. |
 | **64%** | Fewer instance-hours, by running preview machines only in weekday office hours. From the schedule, not a bill; not applied yet. |
 
 <sub>.NET · React · Redis · RabbitMQ · Terraform · ECS · RDS · ALB · GitHub Actions · Playwright</sub>
