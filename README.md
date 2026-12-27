@@ -23,9 +23,12 @@ a payment.
 Six bays for six services: API, AI, web, mobile, analytics and deployment. The line running through them is the one
 set of gRPC contracts they share.
 
-| Measured | What it means, and where it stops |
-| :-- | :-- |
-| **16 of 20** | Unsafe chatbot answers blocked, with 0 of 15 safe ones blocked by mistake. From a 95-case test set written by an agent. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/iplms-measured-dark.svg">
+  <img src="assets/iplms-measured-light.svg" width="100%" alt="Measured: 16 of 20 unsafe chatbot answers blocked, and 0 of 15 safe answers blocked by mistake.">
+</picture>
+
+<sub>From a 95-case test set written by an agent.</sub>
 
 <sub>NestJS · FastAPI · gRPC · ONNX Runtime · React · Flutter · PostgreSQL · pgvector · ClickHouse · Helm</sub>
 
@@ -42,11 +45,12 @@ the two-person team that took it from localhost to the cloud.
 The picture is a test I ran. Two hundred threads for two hundred buyers, all at once. Fifty reach the water, because
 there were fifty units in stock.
 
-| Measured | What it means, and where it stops |
-| :-- | :-- |
-| **0 left, 3 of 3 runs** | 200 buyers, 50 units, after fixing a lost update. The fix is on a branch that is not merged yet. |
-| **1,000 of 1,000** | Events arrived in each of three runs, through a dropped connection and two ten-second outages. One event was handled twice in one run. Test environment, not live traffic. |
-| **64%** | Fewer instance-hours, by running preview machines only in weekday office hours. From the schedule, not a bill; not applied yet. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/eshop-measured-dark.svg">
+  <img src="assets/eshop-measured-light.svg" width="100%" alt="Measured: 200 buyers for 50 units leave 0 in stock. 1,000 events sent, 1,000 arrived. 64% fewer instance-hours.">
+</picture>
+
+<sub><b>Stock:</b> 3 of 3 runs, after fixing a lost update; the fix is on a branch that is not merged yet. <b>Events:</b> each of 3 runs, through a dropped connection and two ten-second outages; one event was handled twice in one run. Test environment, not live traffic. <b>Hours:</b> preview machines run only in weekday office hours. From the schedule, not a bill; not applied yet.</sub>
 
 <sub>.NET · React · Redis · RabbitMQ · Terraform · ECS · RDS · ALB · GitHub Actions · Playwright</sub>
 
