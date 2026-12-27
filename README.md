@@ -50,7 +50,7 @@ there were fifty units in stock.
   <img src="assets/eshop-measured-light.svg" width="100%" alt="Measured: 200 buyers for 50 units leave 0 in stock. 1,000 events sent, 1,000 arrived. 64% fewer instance-hours.">
 </picture>
 
-<sub><b>Stock:</b> 3 of 3 runs, after fixing a lost update; the fix is on a branch that is not merged yet. <b>Events:</b> each of 3 runs, through a dropped connection and two ten-second outages; one event was handled twice in one run. Test environment, not live traffic. <b>Hours:</b> preview machines run only in weekday office hours. From the schedule, not a bill; not applied yet.</sub>
+<sub><b>Stock:</b> 3 of 3 runs, after fixing a lost update; the fix is merged into the develop branch. <b>Events:</b> each of 3 runs, through a dropped connection and two ten-second outages; one event was handled twice in one run. Test environment, not live traffic. <b>Hours:</b> preview machines are designed to run only in weekday office hours. From the planned schedule, not a bill; not applied yet.</sub>
 
 <sub>.NET · React · Redis · RabbitMQ · Terraform · ECS · RDS · ALB · GitHub Actions · Playwright</sub>
 

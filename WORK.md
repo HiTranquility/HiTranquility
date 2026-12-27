@@ -38,7 +38,7 @@ The agent runs at full speed. The human keeps the decisions, and the blue step i
 | Claim | How it was measured | Limits I state up front |
 | :-- | :-- | :-- |
 | Chatbot output filter 16/20 blocked, 0/15 false blocks | 95-case test set, deterministic layer, no LLM call | Test set written by an agent; 6/6 reworded attacks got past the *input* filter |
-| Stock ends at 0 in 3/3 runs (E-Shop) | 200 concurrent buyers, 50 units, before/after JSON | Fix lives on a bug branch not yet merged |
+| Stock ends at 0 in 3/3 runs (E-Shop) | 200 concurrent buyers, 50 units, before/after JSON | Fix is merged into develop, not yet into main |
 | 1,000/1,000 outbox events, 0 lost | 3 runs, each with a dropped connection, a 10 s delivery outage and a 10 s consumer outage | Handler runs repeated per run: 0, 1, 0. Test messages in a test environment, not production traffic |
 | 64% fewer instance-hours | Terraform schedule: 60 of 168 hours per week | Hours by schedule, not a bill; that module has not been applied yet |
 
